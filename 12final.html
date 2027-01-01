@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 12 - Web Puzzle Challenge</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #e94560;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #e94560;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 0 30px rgba(233, 69, 96, 0.3);
+            text-align: center;
+        }
+
+        .success-badge {
+            background: #00ff88;
+            color: #1a1a2e;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .level-badge {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 25px;
+            text-shadow: 0 0 10px #e94560;
+        }
+
+        .puzzle-area {
+            background: #1a1a2e;
+            border: 1px solid #00fff5;
+            border-radius: 10px;
+            padding: 30px;
+            margin: 20px 0;
+        }
+
+        .puzzle-text {
+            color: #ffffff;
+            font-size: 1.3em;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .game-image {
+            max-width: 100%;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+            border: 2px solid #e94560;
+            box-shadow: 0 0 20px rgba(233, 69, 96, 0.3);
+        }
+
+        .hint-box {
+            background: rgba(0, 255, 245, 0.1);
+            border: 1px solid #00fff5;
+            padding: 18px 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+
+        .hint-box p {
+            color: #00fff5;
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .home-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin-top: 25px;
+            background: linear-gradient(45deg, #e94560, #c93555);
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 1em;
+            font-family: 'Courier New', monospace;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .home-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(233, 69, 96, 0.6);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: #666;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        .back-link:hover {
+            color: #e94560;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-badge">🎉 Level 11 Complete! 🎉</div>
+        <span class="level-badge">LEVEL 12</span>
+        <h1>🏁 Final Stage</h1>
+
+        <div class="puzzle-area">
+            <p class="puzzle-text">want to know my ig ? solve the very difficult puzzle.</p>
+            <img src="myIGpuzzle.webp" alt="Mystery puzzle" class="game-image">
+        </div>
+
+        <div class="hint-box">
+            <p>💡 Hint: This is for IG searching. Once you solve it, search the IG ID directly on Instagram.</p>
+        </div>
+
+        <br>
+        <a href="index.html" class="home-btn">🏠 Back to Home</a>
+        <br>
+        <a href="11redactle.html" class="back-link">← Back to Level 11</a>
+    </div>
+</body>
+</html>
